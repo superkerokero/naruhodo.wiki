@@ -1,1 +1,1 @@
-Welcome to the hinabe wiki!
+Welcome to the naruhodo wiki!
